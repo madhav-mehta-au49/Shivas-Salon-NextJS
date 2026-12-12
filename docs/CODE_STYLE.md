@@ -1,0 +1,4 @@
+# Code style
+
+TypeScript strict, React functional components, PascalCase component files, camelCase functions, meaningful IDs, kebab-case CSS and reusable CSS variables. Reuse `components/ui` and `lib`; alias @/* maps project root. Keep pure calculations outside UI, avoid duplicated pricing and unconfirmed data. Prefer semantic HTML and native interaction controls; visible focus and graceful error/empty states. Keep animation lifecycle cleanup and respect reduced motion. Stable keys for lists; avoid unnecessary dependencies. Use local assets, preserve attribution/license files.
+Formatting: Prettier (`npm run format`, `npm run format:check`); TypeScript (`npm run typecheck`); no separate lint configuration in this demo. Use focused commits and explain non-obvious decisions. No credentials or PII in logs. If adding dependency, update lockfile and docs; if changing app scope, update PRD and tests.
